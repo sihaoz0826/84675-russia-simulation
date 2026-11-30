@@ -68,6 +68,7 @@ The core plan (get rich early, build know-how, free-ride on rivals' basic resear
 | Nov 18, after Round 7 | Both medium dice paid 6 (+12), US steal gave +3 L, points 13/26/36, know-how 83 | Score about 336 by our calculation; the professor said there may be one more round next class |
 | Nov 30, Round 8 | Second high-risk jackpot (+36); final points 13/26/72, know-how 106; the US was caught spying on our high-risk research | Score about 553 by our calculation |
 | Nov 30, Round 9 (final) | All research capped; stayed closed; 46 into basic research; know-how 129 | Final score about 564 by our calculation |
+| Nov 30, official results | Official scoreboard: Russia 564.1, US 355.7, China 142.8, France 89.7 | **Russia won**; report updated to explain why |
 
 ## Before the game: how the plan changed
 
@@ -419,6 +420,17 @@ First planned as two rounds left with saving for Round 8; then confirmed that **
 **Russia's final score (our calculation):** weighted points 13 + 2 x 26 + 3 x 72 = 281; know-how multiplier 1 + 0.2 ln(107) = 1.935; points part 543.6; wealth bonus 2 x sqrt(23) = 9.6; **total about 553.**
 
 For comparison, China's wealth bonus is about 24.7 (wealth 153) and the US's about 11.5. A rival would need multiple high-risk jackpots to approach Russia's total; rivals' high-risk points were never visible, so the official ranking comes from the game master.
+
+## Official final scoreboard (announced Nov 30)
+
+| Rank | Team | Wealth | Talent | Know-how | Own basic research | L | M | H | **Score** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **1** | **Russia** | 23 | 0.2 | 129 | 101 | 13 | 26 | 72 | **564.1** |
+| 2 | US | 37 | 296.8 | 289 | 262 | 13 | 20 | 36 | 355.7 |
+| 3 | China | 354 | 468.5 | 165 | 142 | 12 | 20 | 0 | 142.8 |
+| 4 | France | 21 | 1.2 | 78 | 47 | 11 | 16 | 0 | 89.7 |
+
+**Russia won.** Our own calculation (564.1) matched the official score exactly. What decided it: Russia's two high-risk jackpots (worth three times their points) against one for the US and none for China or France. The US had by far the most talent and know-how but converted it into only one radical breakthrough. China saved enormously (wealth 354) but never reached a high-risk breakthrough; its wealth bonus was small relative to research points.
 
 ## Final score after Round 9
 
