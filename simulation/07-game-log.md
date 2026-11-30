@@ -69,6 +69,7 @@ The core plan (get rich early, build know-how, free-ride on rivals' basic resear
 | Nov 30, Round 8 | Second high-risk jackpot (+36); final points 13/26/72, know-how 106; the US was caught spying on our high-risk research | Score about 553 by our calculation |
 | Nov 30, Round 9 (final) | All research capped; stayed closed; 46 into basic research; know-how 129 | Final score about 564 by our calculation |
 | Nov 30, official results | Official scoreboard: Russia 564.1, US 355.7, China 142.8, France 89.7 | **Russia won**; report updated to explain why |
+| Nov 30, debrief | Russia and the US were tied after Round 7; only Russia's high-risk die hit in Round 8 | Report adds the strategy-versus-luck answer and our overconfidence about leading |
 
 ## Before the game: how the plan changed
 
@@ -431,6 +432,23 @@ For comparison, China's wealth bonus is about 24.7 (wealth 153) and the US's abo
 | 4 | France | 21 | 1.2 | 78 | 47 | 11 | 16 | 0 | 89.7 |
 
 **Russia won.** Our own calculation (564.1) matched the official score exactly. What decided it: Russia's two high-risk jackpots (worth three times their points) against one for the US and none for China or France. The US had by far the most talent and know-how but converted it into only one radical breakthrough. China saved enormously (wealth 354) but never reached a high-risk breakthrough; its wealth bonus was small relative to research points.
+
+## Professor's debrief: "Round 8 broke the tie"
+
+From the debrief slide shown in class on Nov 30:
+
+| Team | Score after Round 7 | Score after Round 8 |
+| --- | --- | --- |
+| Russia | 336 | 553 (+217) |
+| US | 336 | 347 |
+| China | 117 | 126 |
+| France | 79 | 80 |
+
+- **Russia and the US were exactly tied after Round 7.** The US had also hit a high-risk jackpot, which we could not see; our belief that we led after Round 6 was overconfident.
+- **Every team bought one high-risk die in Round 8; only Russia's hit.**
+- **All eight spies that round targeted closed countries, so none could steal.** The US closed its borders in Round 8, which is why our two spies on the US were caught and failed.
+- **The US closure blocked China's only path:** copying the US's high-risk points.
+- **Discussion question:** was Round 8 decided by strategy, by luck, or by both? Our answer (in the report): both. Luck decided which die hit; strategy put Russia level with the leader from the smallest starting budget and kept the breakthrough safe from copying.
 
 ## Final score after Round 9
 
