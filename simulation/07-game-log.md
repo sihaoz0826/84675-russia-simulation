@@ -66,7 +66,8 @@ The core plan (get rich early, build know-how, free-ride on rivals' basic resear
 | Nov 18, after Round 6 | **High-risk jackpot: +36 points**; know-how 70; US reopened; two rounds left (7 and 8) | Round 7: max research, spies on the US at L and M, save most for Round 8 and a larger final wealth bonus; Round 8: spend everything |
 | Nov 18, before Round 7 | Confirmed Round 7 is the final round | Dropped the saving: 40 into basic research for the multiplier, spend everything |
 | Nov 18, after Round 7 | Both medium dice paid 6 (+12), US steal gave +3 L, points 13/26/36, know-how 83 | Score about 336 by our calculation; the professor said there may be one more round next class |
-| Nov 30, Round 8 (final) | Second high-risk jackpot (+36); final points 13/26/72, know-how 106; the US was caught spying on our high-risk research | Final score about 553 by our calculation |
+| Nov 30, Round 8 | Second high-risk jackpot (+36); final points 13/26/72, know-how 106; the US was caught spying on our high-risk research | Score about 553 by our calculation |
+| Nov 30, Round 9 (final) | All research capped; stayed closed; 46 into basic research; know-how 129 | Final score about 564 by our calculation |
 
 ## Before the game: how the plan changed
 
@@ -370,9 +371,9 @@ First planned as two rounds left with saving for Round 8; then confirmed that **
 
 **Rivals at the end (public table):** US wealth 31, talent 198.1, L 13, open; China wealth 73, talent 113.2, closed (L 12, M 14 last seen); France wealth 14, open (M 14, H 0 last seen). In the last round France was caught spying on China and the US, and the US was caught spying on China.
 
-## Round 8 (Monday, Nov 30): final round
+## Round 8 (Monday, Nov 30)
 
-**Starting position:** wealth 23, 46 dice, know-how 83, closed, points 13/26/36. Low-risk and medium research were capped; high-risk research (36) was still below its cap of 40. Confirmed as the last round.
+**Starting position:** wealth 23, 46 dice, know-how 83, closed, points 13/26/36. Low-risk and medium research were capped; high-risk research (36) was still below its cap of 40. We were told it would be the last round; one more round followed.
 
 | Item | Choice | Cost |
 | --- | --- | --- |
@@ -396,11 +397,32 @@ First planned as two rounds left with saving for Round 8; then confirmed that **
 
 **Other public events:** every team was caught spying in the last round (France on China and the US; China on the US; the US on Russia and China). The US closed its borders again. China's wealth reached 153.
 
-## Final result
+## Round 9 (Monday, Nov 30): final round
+
+**Starting position:** wealth 23, 46 dice, know-how 106, closed, points 13/26/72. All three research levels were at their caps ("Discovered!"), so no research could be bought.
+
+| Item | Choice | Cost |
+| --- | --- | --- |
+| Education | None | 0 |
+| Borders | No change (closed): protect the high-risk points, which the US had tried to spy on | 0 |
+| Basic research | 46 (everything) | 46 |
+| Applied research | None possible (all levels capped) | 0 |
+| Spies | None (the US and China were closed; France had nothing above our levels) | 0 |
+| Saved | 0 | |
+
+**Reason submitted:** "Our research is now fully developed, so we stay closed to protect our radical breakthroughs from the rivals who tried to spy on them, and put our entire budget into basic research to raise our know-how multiplier, since saved dice are lost in the last round."
+
+**Results:** know-how rose from 106 to **129** (+23 from basic research); points unchanged at 13/26/72. China was caught spying on the US again. China's wealth reached 354 and its talent 468.5; the US's wealth reached 37; France's medium points showed 16.
+
+## Final result (after Round 8; updated below for Round 9)
 
 **Russia's final score (our calculation):** weighted points 13 + 2 x 26 + 3 x 72 = 281; know-how multiplier 1 + 0.2 ln(107) = 1.935; points part 543.6; wealth bonus 2 x sqrt(23) = 9.6; **total about 553.**
 
 For comparison, China's wealth bonus is about 24.7 (wealth 153) and the US's about 11.5. A rival would need multiple high-risk jackpots to approach Russia's total; rivals' high-risk points were never visible, so the official ranking comes from the game master.
+
+## Final score after Round 9
+
+Weighted points 13 + 2 x 26 + 3 x 72 = 281; know-how multiplier 1 + 0.2 ln(130) = 1.974; wealth bonus 2 x sqrt(23) = 9.6; **total about 564** by our calculation. China's wealth bonus is about 37.6 (wealth 354). The official ranking comes from the game master.
 
 ## Earlier status after Round 7 (superseded)
 
