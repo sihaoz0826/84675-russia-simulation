@@ -66,6 +66,7 @@ The core plan (get rich early, build know-how, free-ride on rivals' basic resear
 | Nov 18, after Round 6 | **High-risk jackpot: +36 points**; know-how 70; US reopened; two rounds left (7 and 8) | Round 7: max research, spies on the US at L and M, save most for Round 8 and a larger final wealth bonus; Round 8: spend everything |
 | Nov 18, before Round 7 | Confirmed Round 7 is the final round | Dropped the saving: 40 into basic research for the multiplier, spend everything |
 | Nov 18, after Round 7 | Both medium dice paid 6 (+12), US steal gave +3 L, points 13/26/36, know-how 83 | Score about 336 by our calculation; the professor said there may be one more round next class |
+| Nov 30, Round 8 (final) | Second high-risk jackpot (+36); final points 13/26/72, know-how 106; the US was caught spying on our high-risk research | Final score about 553 by our calculation |
 
 ## Before the game: how the plan changed
 
@@ -369,7 +370,39 @@ First planned as two rounds left with saving for Round 8; then confirmed that **
 
 **Rivals at the end (public table):** US wealth 31, talent 198.1, L 13, open; China wealth 73, talent 113.2, closed (L 12, M 14 last seen); France wealth 14, open (M 14, H 0 last seen). In the last round France was caught spying on China and the US, and the US was caught spying on China.
 
-## Result after Round 7
+## Round 8 (Monday, Nov 30): final round
+
+**Starting position:** wealth 23, 46 dice, know-how 83, closed, points 13/26/36. Low-risk and medium research were capped; high-risk research (36) was still below its cap of 40. Confirmed as the last round.
+
+| Item | Choice | Cost |
+| --- | --- | --- |
+| Education | None | 0 |
+| Borders | No change (closed) | 0 |
+| Basic research | 43 | 43 |
+| Applied research | 1 high-risk (our only research die, so it cost 1) | 1 |
+| Spies | US at H, US at M | 2 |
+| Saved | 0 | |
+
+**Reason submitted:** "In the final round, we stay closed to protect our radical breakthrough, roll our last radical research die, spy on the open US for any larger breakthroughs, and put everything else into basic research to raise our know-how multiplier, since saved dice are lost in the last round."
+
+**Results**
+
+| | Before | After | Notes |
+| --- | --- | --- | --- |
+| Points (L/M/H) | 13/26/36 | **13/26/72** | **Second high-risk jackpot: +36** ("Discovered H tech!") |
+| Know-how | 83 | **106** | +22 from basic research, +1 from the research die |
+| Spies on the US (H and M) | | **Both caught** (public log) | No gain |
+| US spy on Russia (H) | | **Caught**; we were closed, so nothing could have been stolen | |
+
+**Other public events:** every team was caught spying in the last round (France on China and the US; China on the US; the US on Russia and China). The US closed its borders again. China's wealth reached 153.
+
+## Final result
+
+**Russia's final score (our calculation):** weighted points 13 + 2 x 26 + 3 x 72 = 281; know-how multiplier 1 + 0.2 ln(107) = 1.935; points part 543.6; wealth bonus 2 x sqrt(23) = 9.6; **total about 553.**
+
+For comparison, China's wealth bonus is about 24.7 (wealth 153) and the US's about 11.5. A rival would need multiple high-risk jackpots to approach Russia's total; rivals' high-risk points were never visible, so the official ranking comes from the game master.
+
+## Earlier status after Round 7 (superseded)
 
 **Status:** at the end of Wednesday's class the professor said there **might be one more round next class** (Monday, Nov 30), or the game might end here. China's medium points showed 20 on the final public table.
 
