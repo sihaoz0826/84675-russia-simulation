@@ -463,6 +463,25 @@ Measure: each team's share of total score divided by its share of starting wealt
 
 **Discussion question:** the richest country (China) finished third; why didn't wealth turn into points? Our answer (in the report): points come only from research successes, research purchases were capped each round, and wealth adds only a small bonus, so China's saving piled up resources it never converted into breakthroughs; the US closing its borders then blocked China's only path, copying the US's high-risk points.
 
+## Professor's debrief: "Same start, different paths: Russia vs. France"
+
+| | Russia | France |
+| --- | --- | --- |
+| Starting wealth | 4 | 4 |
+| Wealth by Round 5 | 23 | 9 |
+| Top radical (high-risk) odds from | Round 5 | Round 7 |
+| Borders | Closed 6 of 8 rounds | Open 6 of 8 rounds |
+| Radical hits | 2 | 0 |
+| Final score (after Round 8) | 553 | 80 |
+
+**What made the difference (professor's list):**
+1. **Save early.** A bigger budget later paid for more basic research.
+2. **Build know-how before rolling.** Know-how raised the odds and cancelled the talent penalty.
+3. **Protect what you have.** Closed borders meant no spy could take Russia's high-risk points.
+4. **Then the dice.** Each high-risk die had about a 1-in-9 chance (of a jackpot); Russia hit twice.
+
+**Discussion question:** if you played again as France, what would you do differently, and when? (France had the same starting wealth as Russia; the slide suggests saving early, building know-how before rolling, and closing its borders once it had points worth protecting.)
+
 ## Final score after Round 9
 
 Weighted points 13 + 2 x 26 + 3 x 72 = 281; know-how multiplier 1 + 0.2 ln(130) = 1.974; wealth bonus 2 x sqrt(23) = 9.6; **total about 564** by our calculation. China's wealth bonus is about 37.6 (wealth 354). The official ranking comes from the game master.
