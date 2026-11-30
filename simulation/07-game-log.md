@@ -450,6 +450,19 @@ From the debrief slide shown in class on Nov 30:
 - **The US closure blocked China's only path:** copying the US's high-risk points.
 - **Discussion question:** was Round 8 decided by strategy, by luck, or by both? Our answer (in the report): both. Luck decided which die hit; strategy put Russia level with the leader from the smallest starting budget and kept the breakthrough safe from copying.
 
+## Professor's debrief: "Who beat their starting position?"
+
+Measure: each team's share of total score divided by its share of starting wealth (1 = performed as expected).
+
+| Team | Ratio | Professor's label |
+| --- | --- | --- |
+| Russia | 2.38 | Closed and concentrated |
+| US | 0.99 | Open talent hub |
+| China | 0.43 | Wealth builder |
+| France | 0.34 | Open and domestic |
+
+**Discussion question:** the richest country (China) finished third; why didn't wealth turn into points? Our answer (in the report): points come only from research successes, research purchases were capped each round, and wealth adds only a small bonus, so China's saving piled up resources it never converted into breakthroughs; the US closing its borders then blocked China's only path, copying the US's high-risk points.
+
 ## Final score after Round 9
 
 Weighted points 13 + 2 x 26 + 3 x 72 = 281; know-how multiplier 1 + 0.2 ln(130) = 1.974; wealth bonus 2 x sqrt(23) = 9.6; **total about 564** by our calculation. China's wealth bonus is about 37.6 (wealth 354). The official ranking comes from the game master.
